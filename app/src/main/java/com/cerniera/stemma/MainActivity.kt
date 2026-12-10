@@ -111,16 +111,9 @@ class MainActivity : Activity() {
         val s = Screen(this, "Stemma", "Cerniera")
         val drawn = count(State.DRAWN)
         s.status.set("$drawn of ${seen.size}", if (drawn == seen.size) Kit.GOOD else Kit.CHAMPAGNE)
-        s.add(text("Cerniera's icon style for every app on the phone.", 15f, Kit.MUTED), px(8))
-
-        // How it works sits first (30 Nov 2026: guides at the top, not the foot)
-        s.add(Fold(this, "How it works", "Choose Stemma as the launcher's icon pack").apply {
-            listOf(
-                "In Smart Launcher's settings, choose Stemma as the icon pack. Fold Taskbar and Fold Widgets take their icons from the launcher's pack; if another pack is still installed, choose Stemma in their icon settings too.",
-                "Cerniera's own apps keep the icons they have. Every other app gets a glyph for what it does, drawn in the family's hand: never its maker's logo. Two apps that do the same job differ by their one champagne mark.",
-                "An app not drawn yet sits on the family tile, wearing its own icon. Send the list, and the next ones get drawn.",
-            ).forEachIndexed { i, t -> body.addView(text(t, 14.5f, Kit.INK), LinearLayout.LayoutParams(-1, -2).apply { topMargin = px(if (i == 0) 2 else 12) }) }
-        }, px(22))
+        // On a short screen (the cover turned) the line gives way, so the tally and Send stay in view
+        val (_, hDp) = Fit.dp(this)
+        if (hDp >= 520f) s.add(text("Cerniera's icon style for every app on the phone.", 15f, Kit.MUTED), px(8))
 
         s.section("Your apps", Tier.APP)
         val figures = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
@@ -133,6 +126,15 @@ class MainActivity : Activity() {
         val send = primary("Send the list") { share() }
         s.add(send, px(18))
         parts["send"] = send
+
+        // How it works sits straight under the tally: the one thing to do (Send the list) stays in view in every shape
+        s.add(Fold(this, "How it works", "Choose Stemma as the launcher's icon pack").apply {
+            listOf(
+                "In Smart Launcher's settings, choose Stemma as the icon pack. Fold Taskbar and Fold Widgets take their icons from the launcher's pack; if another pack is still installed, choose Stemma in their icon settings too.",
+                "Cerniera's own apps keep the icons they have. Every other app gets a glyph for what it does, drawn in the family's hand: never its maker's logo. Two apps that do the same job differ by their one champagne mark.",
+                "An app not drawn yet sits on the family tile, wearing its own icon. Send the list, and the next ones get drawn.",
+            ).forEachIndexed { i, t -> body.addView(text(t, 14.5f, Kit.INK), LinearLayout.LayoutParams(-1, -2).apply { topMargin = px(if (i == 0) 2 else 12) }) }
+        }, px(18))
 
         val apps = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         if (!two) {
