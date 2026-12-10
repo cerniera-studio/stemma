@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Music: two notes beamed together, the second in champagne -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M47,67V38L71,32V61"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M47,46L71,40"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M33,67a7,5.4 -20 1 0 14,0a7,5.4 -20 1 0 -14,0z"/>
+    <path android:pathData="M57,61a7,5.4 -20 1 0 14,0a7,5.4 -20 1 0 -14,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="56.9" android:startY="55.2" android:endX="71.1" android:endY="66.8">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Stemma: a crest split by the hinge, one roundel in champagne -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,32H74V54C74,68 64,76 54,80C44,76 34,68 34,54Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M54,32V80"/>
+    <path android:pathData="M39.5,44a4.5,4.5 0 1 0 9,0a4.5,4.5 0 1 0 -9,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="39.5" android:startY="39.5" android:endX="48.5" android:endY="48.5">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

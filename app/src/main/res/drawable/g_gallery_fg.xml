@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Gallery: a frame and the hills in it, the sun in champagne -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M35,34H73A5,5 0 0 1 78,39V69A5,5 0 0 1 73,74H35A5,5 0 0 1 30,69V39A5,5 0 0 1 35,34z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,68L46,52L56,62L62,56L74,68"/>
+    <path android:pathData="M59.8,45a4.2,4.2 0 1 0 8.4,0a4.2,4.2 0 1 0 -8.4,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="59.8" android:startY="40.8" android:endX="68.2" android:endY="49.2">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

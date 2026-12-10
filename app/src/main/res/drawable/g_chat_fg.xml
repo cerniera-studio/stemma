@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Chat: two bubbles in conversation, the reply in champagne -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M36,30H58A8,8 0 0 1 66,38V48A8,8 0 0 1 58,56H44L35,63L37,56H36A8,8 0 0 1 28,48V38A8,8 0 0 1 36,30Z"/>
+    <path android:pathData="M53,52H73A7,7 0 0 1 80,59V67A7,7 0 0 1 73,74H53A7,7 0 0 1 46,67V59A7,7 0 0 1 53,52z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="46.0" android:startY="52.0" android:endX="80.0" android:endY="74.0">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

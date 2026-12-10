@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Files: a folder, its label in champagne -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,40V72A3,3 0 0 0 33,75H75A3,3 0 0 0 78,72V46A3,3 0 0 0 75,43H52L47,37H33A3,3 0 0 0 30,40Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,50H78"/>
+    <path android:pathData="M47.2,58H60.8A1.2,1.2 0 0 1 62,59.2V61.8A1.2,1.2 0 0 1 60.8,63H47.2A1.2,1.2 0 0 1 46,61.8V59.2A1.2,1.2 0 0 1 47.2,58z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="46.0" android:startY="58.0" android:endX="62.0" android:endY="63.0">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

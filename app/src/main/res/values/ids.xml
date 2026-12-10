@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The apps pane on wide screens: keeps its scroll through a turn, fold or resize -->
+    <item name="stemma_apps" type="id"/>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,40V72A3,3 0 0 0 33,75H75A3,3 0 0 0 78,72V46A3,3 0 0 0 75,43H52L47,37H33A3,3 0 0 0 30,40Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,50H78"/>
+    <path android:fillColor="#FF000000" android:pathData="M47.2,58H60.8A1.2,1.2 0 0 1 62,59.2V61.8A1.2,1.2 0 0 1 60.8,63H47.2A1.2,1.2 0 0 1 46,61.8V59.2A1.2,1.2 0 0 1 47.2,58z"/>
+</vector>

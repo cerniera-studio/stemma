@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<resources>
+    <version>1</version>
+    <category title="Cerniera"/>
+    <item drawable="abaco"/>
+    <item drawable="cielo"/>
+    <item drawable="collaudo"/>
+    <item drawable="dorso"/>
+    <item drawable="fold_motion"/>
+    <item drawable="fold_taskbar"/>
+    <item drawable="fold_widgets"/>
+    <item drawable="indagine"/>
+    <item drawable="nastro"/>
+    <item drawable="nodo"/>
+    <item drawable="officina"/>
+    <item drawable="riserva"/>
+    <item drawable="solco"/>
+    <item drawable="sveglia"/>
+    <item drawable="stemma"/>
+    <item drawable="phone"/>
+    <item drawable="messages"/>
+    <item drawable="chat"/>
+    <item drawable="camera"/>
+    <item drawable="gallery"/>
+    <item drawable="settings"/>
+    <item drawable="browser"/>
+    <item drawable="mail_seal"/>
+    <item drawable="mail_tab"/>
+    <item drawable="music"/>
+    <item drawable="store"/>
+    <item drawable="video"/>
+    <item drawable="maps"/>
+    <item drawable="clock"/>
+    <item drawable="calendar"/>
+    <item drawable="files"/>
+</resources>

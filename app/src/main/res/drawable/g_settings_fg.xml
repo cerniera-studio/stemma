@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Settings: a gear, its hub in champagne -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M70.92,52.33L75.89,56.16L75.05,60.39L68.99,62.01L67.14,64.78L67.96,71.01L64.37,73.40L58.93,70.27L55.67,70.92L51.84,75.89L47.61,75.05L45.99,68.99L43.22,67.14L36.99,67.96L34.60,64.37L37.73,58.93L37.08,55.67L32.11,51.84L32.95,47.61L39.01,45.99L40.86,43.22L40.04,36.99L43.63,34.60L49.07,37.73L52.33,37.08L56.16,32.11L60.39,32.95L62.01,39.01L64.78,40.86L71.01,40.04L73.40,43.63L70.27,49.07z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M45,54a9,9 0 1 0 18,0a9,9 0 1 0 -18,0z"/>
+    <path android:pathData="M49.8,54a4.2,4.2 0 1 0 8.4,0a4.2,4.2 0 1 0 -8.4,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="49.8" android:startY="49.8" android:endX="58.2" android:endY="58.2">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
