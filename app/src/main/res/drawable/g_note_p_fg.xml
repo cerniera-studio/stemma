@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- PayPal: a banknote with its medallion, the initial in it (P) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,38H78A4,4 0 0 1 82,42V66A4,4 0 0 1 78,70H30A4,4 0 0 1 26,66V42A4,4 0 0 1 30,38z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M43.5,54a10.5,10.5 0 1 0 21,0a10.5,10.5 0 1 0 -21,0z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M32,44H38"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M70,64H76"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M33.3,61a2.2,2.2 0 1 0 4.4,0a2.2,2.2 0 1 0 -4.4,0z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M70.3,47a2.2,2.2 0 1 0 4.4,0a2.2,2.2 0 1 0 -4.4,0z"/>
+    <path android:pathData="M50.17 48.5V59.5H52.41V48.5ZM51.54 50.4H53.72Q54.61 50.4 55.13 50.8Q55.66 51.21 55.66 52Q55.66 52.79 55.13 53.2Q54.61 53.61 53.72 53.61H51.54V55.5H53.72Q55.03 55.5 55.94 55.08Q56.86 54.66 57.35 53.87Q57.83 53.08 57.83 52Q57.83 50.91 57.35 50.13Q56.86 49.35 55.94 48.92Q55.03 48.5 53.72 48.5H51.54Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="50.2" android:startY="48.5" android:endX="57.8" android:endY="59.5">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

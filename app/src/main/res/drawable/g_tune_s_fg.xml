@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Spotify: a quaver, the initial beside it (S) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M67,72V33L77,38"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M55.5,72a6,6 0 1 0 12,0a6,6 0 1 0 -12,0z"/>
+    <path android:pathData="M37.64 57.12 34.86 59.09Q35.5 60.42 36.61 61.55Q37.72 62.67 39.23 63.34Q40.73 64 42.49 64Q43.77 64 44.96 63.61Q46.15 63.22 47.09 62.48Q48.04 61.74 48.59 60.65Q49.14 59.56 49.14 58.17Q49.14 56.95 48.73 56.02Q48.33 55.1 47.65 54.4Q46.96 53.71 46.1 53.22Q45.23 52.74 44.31 52.41Q42.89 51.91 41.94 51.44Q40.99 50.97 40.52 50.43Q40.05 49.9 40.05 49.2Q40.05 48.48 40.62 47.96Q41.2 47.44 42.35 47.44Q43.2 47.44 43.88 47.77Q44.55 48.1 45.09 48.65Q45.63 49.21 46.02 49.91L49.04 48.21Q48.56 47.21 47.67 46.28Q46.78 45.34 45.46 44.72Q44.15 44.11 42.34 44.11Q40.58 44.11 39.16 44.76Q37.73 45.4 36.9 46.58Q36.07 47.76 36.07 49.37Q36.07 50.74 36.58 51.7Q37.09 52.67 37.89 53.33Q38.68 53.99 39.55 54.41Q40.43 54.84 41.12 55.09Q42.41 55.57 43.28 55.99Q44.16 56.41 44.61 56.96Q45.06 57.51 45.06 58.4Q45.06 59.42 44.32 60.02Q43.59 60.62 42.42 60.62Q41.4 60.62 40.54 60.19Q39.67 59.76 38.96 58.97Q38.24 58.18 37.64 57.12Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="34.9" android:startY="44.1" android:endX="49.1" android:endY="64.0">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

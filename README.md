@@ -7,8 +7,9 @@ Cerniera's icon style for every app on the Galaxy Z Fold, as an icon pack, in pl
 
 - **One hand.** Every icon is the family's: the smoked green-black tile, ivory line work, at most
   one element in champagne. Cerniera's own apps keep the icons they have (copied into `family/`).
-- **Other makers' apps** get a glyph for what they do, never the maker's logo. Two apps doing the
-  same job are told apart by their one champagne mark (Gmail's seal, Outlook's tab).
+- **Other makers' apps** get a glyph for what they do, never the maker's logo. Apps that share a
+  job (banks, cards, wallets, music players) wear the job's drawing with a gold initial set in Jost,
+  the Kit's own face, as their one champagne element: Halifax is a portico with an H on its front.
 - **Not drawn yet:** the app's own icon, set on the family tile at 60%.
 - **The app** shows every app on the phone as the pack dresses it, counts how many are drawn, and
   sends the list of the rest (with each app's exact door) so the next glyphs can be drawn.
@@ -18,7 +19,7 @@ Cerniera's icon style for every app on the Galaxy Z Fold, as an icon pack, in pl
 ## Drawing more
 
 Everything is made by `tools/stemma.py`: the glyph library, the family list and the apps with their
-doors. Change it there, run `python3 tools/stemma.py` (needs `svgpathtools` and `cairosvg`), and
+doors. Change it there, run `python3 tools/stemma.py` (needs `svgpathtools`, `fonttools` and `cairosvg`), and
 commit the files it writes. CI runs it with `--check` and fails if anything is stale or a glyph
 leaves the 21–87 safe zone.
 

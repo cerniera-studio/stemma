@@ -85,9 +85,6 @@ GLYPHS = {
     "mail_tab": ("Mail (Outlook): an envelope with a champagne tab at its corner",
                  [rrect(30, 36, 74, 66, 4), "M31,38L52,54L73,38"],
                  rrect(64, 60, 78, 74, 2.5)),
-    "music": ("Music: two notes beamed together, the second in champagne",
-              ["M47,67V38L71,32V61", "M47,46L71,40", "M33,67a7,5.4 -20 1 0 14,0a7,5.4 -20 1 0 -14,0z"],
-              "M57,61a7,5.4 -20 1 0 14,0a7,5.4 -20 1 0 -14,0z"),
     "store": ("Store: a shopping bag, play in champagne",
               ["M34,44H74L72,76H36Z", "M46,44V40A8,8 0 0 1 62,40V44"],
               "M49,52L63,60L49,68Z"),
@@ -129,9 +126,9 @@ FAMILY = [
     ("Sveglia", "com.cerniera.sveglia/com.cerniera.sveglia.MainActivity", "sveglia"),
 ]
 
-# Other makers' apps, glyph by job. Each door (launcher activity) is the best known name, not yet
-# read from the Fold: Stemma's "Your apps" lists the real ones, and an app whose door differs
-# shows as "drawn, door changed" until its line here is corrected.
+# Other makers' apps, glyph by job. Doors first set from the best known names; Calendar's and My
+# Files' corrected from the list Stemma sent from the Fold on 22 Dec 2026. An app whose door
+# differs shows as "drawn, door changed" until its line here is corrected.
 APPS = [
     ("Stemma", "com.cerniera.stemma/com.cerniera.stemma.MainActivity", "stemma"),
     ("Phone", "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity", "phone"),
@@ -143,15 +140,162 @@ APPS = [
     ("Chrome", "com.android.chrome/com.google.android.apps.chrome.Main", "browser"),
     ("Gmail", "com.google.android.gm/com.google.android.gm.ConversationListActivityGmail", "mail_seal"),
     ("Outlook", "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity", "mail_tab"),
-    ("Spotify", "com.spotify.music/com.spotify.music.MainActivity", "music"),
     ("Play Store", "com.android.vending/com.android.vending.AssetBrowserActivity", "store"),
     ("YouTube", "com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity", "video"),
     ("Maps", "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "maps"),
     ("Clock", "com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage", "clock"),
-    ("Calendar", "com.samsung.android.calendar/com.android.calendar.AllInOneActivity", "calendar"),
-    ("My Files", "com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity", "files"),
-    ("My Files", "com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity", "files"),
+    ("Calendar", "com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity", "calendar"),
+    ("My Files", "com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.MainActivity", "files"),
 ]
+
+
+# ---- Apps that share a job: the job's drawing, told apart by a gold initial (Mechack, 22 Dec 2026)
+# The initial is the glyph's one champagne element, set in Jost SemiBold (the Kit's own face) and
+# seated where the job's drawing leaves room for it: on the bank's front, the card's face, the coin.
+# Never the maker's logo or lettering: the family's type on the family's drawing.
+
+FONTS = os.path.join(ROOT, "kit/kit/src/main/assets/fonts")
+_FONT = {}
+
+
+def initial(text, cx, cy, cap, wght=600, track=40):
+    """The outline of `text` in Jost at `wght`, its capitals `cap` tall, centred on cx, cy."""
+    from fontTools.ttLib import TTFont
+    from fontTools.pens.svgPathPen import SVGPathPen
+    from fontTools.pens.transformPen import TransformPen
+    from fontTools.pens.boundsPen import BoundsPen
+    if wght not in _FONT:
+        from fontTools.varLib.instancer import instantiateVariableFont
+        _FONT[wght] = instantiateVariableFont(TTFont(os.path.join(FONTS, "Jost.ttf")), {"wght": wght})
+    t = _FONT[wght]; gs = t.getGlyphSet(); cmap = t.getBestCmap()
+    k = cap / t["OS/2"].sCapHeight
+    names = [cmap[ord(c)] for c in text]
+    x, lo, hi = 0, [], []
+    for n in names:
+        bp = BoundsPen(gs); gs[n].draw(bp)
+        if bp.bounds: lo.append(x + bp.bounds[0]); hi.append(x + bp.bounds[2])
+        x += gs[n].width + track
+    ox, oy = cx - (min(lo) + max(hi)) / 2 * k, cy + cap / 2
+    pen, x = SVGPathPen(gs, ntos=lambda v: f"{v:.2f}".rstrip("0").rstrip(".")), 0
+    for n in names:
+        gs[n].draw(TransformPen(pen, (k, 0, 0, -k, ox + x * k, oy))); x += gs[n].width + track
+    return pen.getCommands()
+
+
+def _ticks(cx, cy, r0, r1, angles):
+    out = []
+    for a in angles:
+        c, s_ = math.cos(math.radians(a)), math.sin(math.radians(a))
+        out.append(f"M{cx + r0 * c:.2f},{cy + r0 * s_:.2f}L{cx + r1 * c:.2f},{cy + r1 * s_:.2f}")
+    return out
+
+
+# Each job: what it shows, its ivory lines, and the seat for the initial (centre x, centre y, cap height)
+JOBS = {
+    "bank": ("a bank's portico, the initial on its front",
+             ["M30,45L54,31L78,45Z", "M30,77H78", "M33,72.5H75", "M34.5,50V68", "M40.5,50V68", "M67.5,50V68", "M73.5,50V68"],
+             (54, 59, 13)),
+    "card": ("a card, its chip, the initial on its face",
+             [rrect(27, 36, 81, 72, 6), rrect(34, 45, 45, 54, 2), "M39.5,45V54", "M34,49.5H45", "M34,64H46"],
+             (66, 56, 13)),
+    "paylater": ("a card paid in four, the first part paid, the initial on its face",
+                 [rrect(29, 32, 79, 62, 6), circle(37, 73, 3.2), circle(49, 73, 3.2), circle(61, 73, 3.2), circle(73, 73, 3.2),
+                  "M35.6,73L36.7,74.2L38.6,71.8"],
+                 (54, 47, 13)),
+    "coin": ("a milled coin, the initial struck in it",
+             [circle(54, 54, 22), circle(54, 54, 17.5)] + _ticks(54, 54, 19.2, 20.6, range(0, 360, 20)),
+             (54, 54, 16)),
+    "chart": ("a market chart climbing, the initial in its corner",
+              ["M31,31V77H78", "M36,68L47,57L55,62L66,47L75,39", "M69,39H75V45"],
+              (43, 41, 15)),
+    "gauge": ("a score gauge near the top, the initial under its pivot",
+              ["M30,62A24,24 0 0 1 78,62", "M54,62L67,46", circle(54, 62, 2.2)] + _ticks(54, 62, 17, 20.5, (210, 240, 270, 300, 330)),
+              (54, 74, 10)),
+    "savings": ("a money box with a coin going in, the initial on its side",
+                [rrect(31, 45, 77, 77, 6), "M46,51H62", circle(54, 35, 6.5), "M54,32.5V37.5"],
+                (54, 67.5, 11)),
+    "wallet": ("a wallet with its clasp, the initial on its front",
+               [rrect(27, 38, 81, 76, 7), "M81,49H66A8,8 0 0 0 66,65H81", circle(67.5, 57, 1.8), "M33,38L37,32H71L75,38"],
+               (44, 57, 14)),
+    "note": ("a banknote with its medallion, the initial in it",
+             [rrect(26, 38, 82, 70, 4), circle(54, 54, 10.5), "M32,44H38", "M70,64H76", circle(35.5, 61, 2.2), circle(72.5, 47, 2.2)],
+             (54, 54, 11)),
+    "radio": ("a radio with its grille and aerial, the initial on its dial",
+              [rrect(27, 44, 81, 78, 6), "M38,44L66,30", circle(44, 61, 10.5), "M61,54H75", "M61,61H75", "M61,68H75"],
+              (44, 61, 11)),
+    "audiobook": ("an open book under headphones, the initial on its page",
+                  ["M54,52C47,48 38,48 31,50V76C38,74 47,74 54,78C61,74 70,74 77,76V50C70,48 61,48 54,52Z", "M54,52V78",
+                   "M34,44A20,20 0 0 1 74,44", rrect(30, 40, 37, 50, 2.5), rrect(71, 40, 78, 50, 2.5)],
+                  (65.5, 63, 10)),
+    "amp": ("an amplifier head, gain and volume knobs set, the initial on its front",
+            [rrect(26, 38, 82, 70, 6), "M26,46H82", circle(62, 59, 5.5), "M62,59L59,55", circle(74, 59, 5.5), "M74,59L77.5,55.5",
+             circle(31, 42, 1)],
+            (41, 59, 12)),
+    "tune": ("a quaver, the initial beside it",
+             ["M67,72V33L77,38", circle(61.5, 72, 6)],
+             (42, 54, 19)),
+    "mixer": ("a mixing desk's faders, the initial beside them",
+              [rrect(27, 30, 81, 78, 6), "M59,38V70", "M71,38V70", rrect(55.5, 45, 62.5, 50, 1.5), rrect(67.5, 58, 74.5, 63, 1.5)],
+              (41, 54, 15)),
+    "speaker": ("a speaker, the initial in its woofer",
+                [rrect(36, 26, 72, 82, 7), circle(54, 38, 3.5), circle(54, 62, 12)],
+                (54, 62, 11)),
+    "headphones": ("headphones, the initial between the cups",
+                   ["M31,62V56A23,23 0 0 1 77,56V62", rrect(27, 58, 38, 80, 4.5), rrect(70, 58, 81, 80, 4.5)],
+                   (54, 69, 13)),
+    "earbuds": ("an earbuds case, its two buds above, the initial on its front",
+                [rrect(30, 46, 78, 78, 13), "M30,57H78", "M37.5,46A6.5,6.5 0 0 1 50.5,46", "M57.5,46A6.5,6.5 0 0 1 70.5,46"],
+                (54, 68, 11)),
+}
+
+# Label, door, job, initial (22 Dec 2026: the money and music groups, the first of the Fold's list)
+MARKED = [
+    ("Chase", "com.chase.intl/com.mobile.MainActivity", "bank", "C"),
+    ("Halifax", "com.grppl.android.shell.halifax/com.halifax.halifax.GrappleActivity", "bank", "H"),
+    ("Lloyds", "com.grppl.android.shell.CMBlloydsTSB73/com.halifax.halifax.GrappleActivity", "bank", "L"),
+    ("Revolut", "com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity", "bank", "R"),
+    ("YBS", "uk.co.ybs.savings.external/uk.co.ybs.savings.app.launching.Launcher", "bank", "Y"),
+    ("Zempler", "co.uk.mycashplus.maapp/co.uk.mycashplus.maapp.ui.splash.view.SplashActivity", "bank", "Z"),
+    ("Capital One", "com.ie.capitalone.uk/uk.co.capitalone.android.MainActivity", "card", "C1"),
+    ("Curve Pay", "com.imaginecurve.curve.prd/com.curve.startup.launch.LaunchActivity", "card", "C"),
+    ("Fluid Card", "com.newday.fluid/uk.co.newday.creditcard.ui.splash.SplashActivity", "card", "F"),
+    ("Clearpay", "com.afterpaymobile.uk/com.afterpaymobile.uk.MainActivity", "paylater", "C"),
+    ("Klarna", "com.myklarnamobile/com.klarna.LaunchActivity", "paylater", "K"),
+    ("Laybuy", "com.laybuy.laybuy/com.laybuy.Laybuy.MainActivity", "paylater", "L"),
+    ("Coinbase", "com.coinbase.android/com.coinbase.retailnativeruntime.LaunchActivity", "coin", "C"),
+    ("Nexo", "com.nexowallet/com.nexowallet.MainActivity", "coin", "N"),
+    ("eToro", "com.etoro.openbook/com.etoro.openbook.MainActivity", "chart", "e"),
+    ("Experian", "net.intellectsoft.experian/uk.co.experian.mobile.MainActivity", "gauge", "E"),
+    ("Moneybox", "com.moneyboxapp/com.moneyboxapp.app.REGULAR", "savings", "M"),
+    ("Wallet (Google)", "com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity", "wallet", "G"),
+    ("Wallet (Samsung)", "com.samsung.android.spay/com.samsung.android.spay.ui.SpayMainActivity", "wallet", "S"),
+    ("Wallet (org.toshi)", "org.toshi/org.toshi.MainActivity", "wallet", "W"),
+    ("Blockchain Wallet", "com.samsung.android.scryptowallet/com.samsung.android.scryptowallet.views.SplashActivity", "wallet", "B"),
+    ("PayPal", "com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity", "note", "P"),
+    ("BBC Sounds", "com.bbc.sounds/com.bbc.sounds.ui.activity.MainActivity", "radio", "B"),
+    ("Audible", "com.audible.application/com.audible.application.MainLauncher", "audiobook", "A"),
+    ("Poweramp", "com.maxmpz.audioplayer/com.maxmpz.audioplayer.standard_mu", "amp", "P"),
+    ("Spotify", "com.spotify.music/com.spotify.music.MainActivity", "tune", "S"),
+    ("Music (Samsung)", "com.sec.android.app.music/com.sec.android.app.music.common.activity.MusicMainActivity", "tune", "M"),
+    ("YT Music", "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity", "tune", "Y"),
+    ("Moises", "ai.moises/ai.moises.ui.splashscreen.SplashScreen", "mixer", "M"),
+    ("Sonos", "com.sonos.acr2/com.sonos.passport.ui.launcheractivity.LauncherActivity", "speaker", "S"),
+    ("Bose", "com.bose.bosemusic/com.bose.madrid.SplashScreenActivity", "headphones", "B"),
+    ("Sound Connect", "com.sony.songpal.mdr/com.sony.songpal.mdr.vim.activity.MdrMainActivity", "headphones", "S"),
+    ("JLab", "com.jlab.app/com.provista.jlab.SplashActivity", "earbuds", "J"),
+]
+
+
+def marked_name(job, text):
+    return f"{job}_" + "".join(c.lower() + ("_lc" if c.islower() else "") for c in text)
+
+
+for _lab, _door, _job, _text in MARKED:
+    _note, _lines, (_cx, _cy, _cap) = JOBS[_job]
+    _g = marked_name(_job, _text)
+    if _g not in GLYPHS:
+        GLYPHS[_g] = (f"{_lab}: {_note} ({_text})", _lines, initial(_text, _cx, _cy, _cap))
+    APPS.append((_lab, _door, _g))
 
 HEAD = ('<?xml version="1.0" encoding="utf-8"?>\n<!-- Written by tools/stemma.py: change it there. -->\n')
 VEC = ('<vector xmlns:android="http://schemas.android.com/apk/res/android"\n'

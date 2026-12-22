@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,45L54,31L78,45Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,77H78"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M33,72.5H75"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34.5,50V68"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M40.5,50V68"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M67.5,50V68"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M73.5,50V68"/>
+    <path android:fillColor="#FF000000" android:pathData="M51.96 59.45 55.86 65.5H59L54.76 59.45ZM49 52.5V65.5H51.65V52.5ZM50.63 54.77H53.2Q53.9 54.77 54.41 55Q54.92 55.23 55.21 55.66Q55.49 56.09 55.49 56.72Q55.49 57.33 55.21 57.77Q54.92 58.21 54.41 58.44Q53.9 58.67 53.2 58.67H50.63V60.78H53.36Q54.9 60.78 55.99 60.26Q57.07 59.74 57.64 58.81Q58.22 57.87 58.22 56.64Q58.22 55.39 57.64 54.46Q57.07 53.53 55.99 53.02Q54.9 52.5 53.36 52.5H50.63Z"/>
+</vector>

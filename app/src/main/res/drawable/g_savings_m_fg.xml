@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Moneybox: a money box with a coin going in, the initial on its side (M) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M37,45H71A6,6 0 0 1 77,51V71A6,6 0 0 1 71,77H37A6,6 0 0 1 31,71V51A6,6 0 0 1 37,45z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M46,51H62"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M47.5,35a6.5,6.5 0 1 0 13,0a6.5,6.5 0 1 0 -13,0z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M54,32.5V37.5"/>
+    <path android:pathData="M50.81 66.83 54 71.98 57.19 66.83 57.89 73H60.24L58.6 61.45L54 68.55L49.4 61.45L47.76 73H50.11Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="47.8" android:startY="61.5" android:endX="60.2" android:endY="73.0">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

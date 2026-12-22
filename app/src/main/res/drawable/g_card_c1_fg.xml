@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Capital One: a card, its chip, the initial on its face (C1) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M33,36H75A6,6 0 0 1 81,42V66A6,6 0 0 1 75,72H33A6,6 0 0 1 27,66V42A6,6 0 0 1 33,36z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M36,45H43A2,2 0 0 1 45,47V52A2,2 0 0 1 43,54H36A2,2 0 0 1 34,52V47A2,2 0 0 1 36,45z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M39.5,45V54"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,49.5H45"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,64H46"/>
+    <path android:pathData="M58.87 56Q58.87 54.7 59.45 53.76Q60.03 52.81 60.98 52.3Q61.93 51.78 63.05 51.78Q63.98 51.78 64.71 52.02Q65.44 52.26 66.02 52.67Q66.6 53.08 67.03 53.57V50.59Q66.23 49.94 65.29 49.59Q64.36 49.23 62.93 49.23Q61.43 49.23 60.16 49.72Q58.89 50.21 57.95 51.12Q57.02 52.02 56.51 53.26Q55.99 54.5 55.99 56Q55.99 57.5 56.51 58.74Q57.02 59.98 57.95 60.88Q58.89 61.79 60.16 62.28Q61.43 62.77 62.93 62.77Q64.36 62.77 65.29 62.41Q66.23 62.05 67.03 61.41V58.43Q66.6 58.92 66.02 59.33Q65.44 59.73 64.71 59.97Q63.98 60.22 63.05 60.22Q61.93 60.22 60.98 59.7Q60.03 59.19 59.45 58.24Q58.87 57.29 58.87 56ZM70.32 52.88 73.44 52.07V62.5H76.01V49.27L70.32 50.49Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="56.0" android:startY="49.2" android:endX="76.0" android:endY="62.8">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

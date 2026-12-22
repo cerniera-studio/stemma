@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- eToro: a market chart climbing, the initial in its corner (e) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M31,31V77H78"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M36,68L47,57L55,62L66,47L75,39"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M69,39H75V45"/>
+    <path android:pathData="M43.09 48.71Q44.88 48.71 46.14 48.02Q47.41 47.32 48.19 45.93L45.76 45.17Q45.35 45.89 44.69 46.25Q44.02 46.6 43.12 46.6Q42.29 46.6 41.72 46.24Q41.15 45.87 40.85 45.18Q40.56 44.49 40.56 43.51Q40.58 42.48 40.86 41.79Q41.15 41.09 41.71 40.74Q42.26 40.39 43.07 40.39Q43.73 40.39 44.22 40.68Q44.71 40.97 44.99 41.49Q45.26 42.02 45.26 42.74Q45.26 42.89 45.19 43.11Q45.11 43.33 45.02 43.47L45.76 42.49H39.37V44.18H48.2Q48.21 44.06 48.22 43.85Q48.23 43.64 48.23 43.44Q48.23 41.86 47.63 40.74Q47.03 39.61 45.89 39.02Q44.75 38.43 43.12 38.43Q41.48 38.43 40.28 39.06Q39.08 39.69 38.42 40.84Q37.77 41.99 37.77 43.57Q37.77 45.13 38.43 46.28Q39.08 47.43 40.28 48.07Q41.48 48.71 43.09 48.71Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="37.8" android:startY="38.4" android:endX="48.2" android:endY="48.7">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Fluid Card: a card, its chip, the initial on its face (F) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M33,36H75A6,6 0 0 1 81,42V66A6,6 0 0 1 75,72H33A6,6 0 0 1 27,66V42A6,6 0 0 1 33,36z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M36,45H43A2,2 0 0 1 45,47V52A2,2 0 0 1 43,54H36A2,2 0 0 1 34,52V47A2,2 0 0 1 36,45z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M39.5,45V54"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,49.5H45"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,64H46"/>
+    <path android:pathData="M63.95 51.82H69.76V49.5H63.95ZM63.95 56.94H69.58V54.74H63.95ZM62.24 49.5V62.5H64.81V49.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="62.2" android:startY="49.5" android:endX="69.8" android:endY="62.5">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -52,8 +52,6 @@
     <item component="ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail}" drawable="mail_seal"/>
     <!-- Outlook -->
     <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="mail_tab"/>
-    <!-- Spotify -->
-    <item component="ComponentInfo{com.spotify.music/com.spotify.music.MainActivity}" drawable="music"/>
     <!-- Play Store -->
     <item component="ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}" drawable="store"/>
     <!-- YouTube -->
@@ -63,9 +61,73 @@
     <!-- Clock -->
     <item component="ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage}" drawable="clock"/>
     <!-- Calendar -->
-    <item component="ComponentInfo{com.samsung.android.calendar/com.android.calendar.AllInOneActivity}" drawable="calendar"/>
+    <item component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" drawable="calendar"/>
     <!-- My Files -->
-    <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity}" drawable="files"/>
-    <!-- My Files -->
-    <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity}" drawable="files"/>
+    <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.MainActivity}" drawable="files"/>
+    <!-- Chase -->
+    <item component="ComponentInfo{com.chase.intl/com.mobile.MainActivity}" drawable="bank_c"/>
+    <!-- Halifax -->
+    <item component="ComponentInfo{com.grppl.android.shell.halifax/com.halifax.halifax.GrappleActivity}" drawable="bank_h"/>
+    <!-- Lloyds -->
+    <item component="ComponentInfo{com.grppl.android.shell.CMBlloydsTSB73/com.halifax.halifax.GrappleActivity}" drawable="bank_l"/>
+    <!-- Revolut -->
+    <item component="ComponentInfo{com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity}" drawable="bank_r"/>
+    <!-- YBS -->
+    <item component="ComponentInfo{uk.co.ybs.savings.external/uk.co.ybs.savings.app.launching.Launcher}" drawable="bank_y"/>
+    <!-- Zempler -->
+    <item component="ComponentInfo{co.uk.mycashplus.maapp/co.uk.mycashplus.maapp.ui.splash.view.SplashActivity}" drawable="bank_z"/>
+    <!-- Capital One -->
+    <item component="ComponentInfo{com.ie.capitalone.uk/uk.co.capitalone.android.MainActivity}" drawable="card_c1"/>
+    <!-- Curve Pay -->
+    <item component="ComponentInfo{com.imaginecurve.curve.prd/com.curve.startup.launch.LaunchActivity}" drawable="card_c"/>
+    <!-- Fluid Card -->
+    <item component="ComponentInfo{com.newday.fluid/uk.co.newday.creditcard.ui.splash.SplashActivity}" drawable="card_f"/>
+    <!-- Clearpay -->
+    <item component="ComponentInfo{com.afterpaymobile.uk/com.afterpaymobile.uk.MainActivity}" drawable="paylater_c"/>
+    <!-- Klarna -->
+    <item component="ComponentInfo{com.myklarnamobile/com.klarna.LaunchActivity}" drawable="paylater_k"/>
+    <!-- Laybuy -->
+    <item component="ComponentInfo{com.laybuy.laybuy/com.laybuy.Laybuy.MainActivity}" drawable="paylater_l"/>
+    <!-- Coinbase -->
+    <item component="ComponentInfo{com.coinbase.android/com.coinbase.retailnativeruntime.LaunchActivity}" drawable="coin_c"/>
+    <!-- Nexo -->
+    <item component="ComponentInfo{com.nexowallet/com.nexowallet.MainActivity}" drawable="coin_n"/>
+    <!-- eToro -->
+    <item component="ComponentInfo{com.etoro.openbook/com.etoro.openbook.MainActivity}" drawable="chart_e_lc"/>
+    <!-- Experian -->
+    <item component="ComponentInfo{net.intellectsoft.experian/uk.co.experian.mobile.MainActivity}" drawable="gauge_e"/>
+    <!-- Moneybox -->
+    <item component="ComponentInfo{com.moneyboxapp/com.moneyboxapp.app.REGULAR}" drawable="savings_m"/>
+    <!-- Wallet (Google) -->
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity}" drawable="wallet_g"/>
+    <!-- Wallet (Samsung) -->
+    <item component="ComponentInfo{com.samsung.android.spay/com.samsung.android.spay.ui.SpayMainActivity}" drawable="wallet_s"/>
+    <!-- Wallet (org.toshi) -->
+    <item component="ComponentInfo{org.toshi/org.toshi.MainActivity}" drawable="wallet_w"/>
+    <!-- Blockchain Wallet -->
+    <item component="ComponentInfo{com.samsung.android.scryptowallet/com.samsung.android.scryptowallet.views.SplashActivity}" drawable="wallet_b"/>
+    <!-- PayPal -->
+    <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity}" drawable="note_p"/>
+    <!-- BBC Sounds -->
+    <item component="ComponentInfo{com.bbc.sounds/com.bbc.sounds.ui.activity.MainActivity}" drawable="radio_b"/>
+    <!-- Audible -->
+    <item component="ComponentInfo{com.audible.application/com.audible.application.MainLauncher}" drawable="audiobook_a"/>
+    <!-- Poweramp -->
+    <item component="ComponentInfo{com.maxmpz.audioplayer/com.maxmpz.audioplayer.standard_mu}" drawable="amp_p"/>
+    <!-- Spotify -->
+    <item component="ComponentInfo{com.spotify.music/com.spotify.music.MainActivity}" drawable="tune_s"/>
+    <!-- Music (Samsung) -->
+    <item component="ComponentInfo{com.sec.android.app.music/com.sec.android.app.music.common.activity.MusicMainActivity}" drawable="tune_m"/>
+    <!-- YT Music -->
+    <item component="ComponentInfo{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity}" drawable="tune_y"/>
+    <!-- Moises -->
+    <item component="ComponentInfo{ai.moises/ai.moises.ui.splashscreen.SplashScreen}" drawable="mixer_m"/>
+    <!-- Sonos -->
+    <item component="ComponentInfo{com.sonos.acr2/com.sonos.passport.ui.launcheractivity.LauncherActivity}" drawable="speaker_s"/>
+    <!-- Bose -->
+    <item component="ComponentInfo{com.bose.bosemusic/com.bose.madrid.SplashScreenActivity}" drawable="headphones_b"/>
+    <!-- Sound Connect -->
+    <item component="ComponentInfo{com.sony.songpal.mdr/com.sony.songpal.mdr.vim.activity.MdrMainActivity}" drawable="headphones_s"/>
+    <!-- JLab -->
+    <item component="ComponentInfo{com.jlab.app/com.provista.jlab.SplashActivity}" drawable="earbuds_j"/>
 </resources>

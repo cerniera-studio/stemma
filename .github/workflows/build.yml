@@ -27,7 +27,7 @@ jobs:
       # The pack is written by tools/stemma.py: fail if its files are stale or a glyph leaves the safe zone
       - name: Check the pack
         run: |
-          pip install -q svgpathtools
+          pip install -q svgpathtools fonttools
           python3 tools/stemma.py --check
 
       - name: Check the signing secret

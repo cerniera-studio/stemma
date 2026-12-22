@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M31,62V56A23,23 0 0 1 77,56V62"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M31.5,58H33.5A4.5,4.5 0 0 1 38,62.5V75.5A4.5,4.5 0 0 1 33.5,80H31.5A4.5,4.5 0 0 1 27,75.5V62.5A4.5,4.5 0 0 1 31.5,58z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M74.5,58H76.5A4.5,4.5 0 0 1 81,62.5V75.5A4.5,4.5 0 0 1 76.5,80H74.5A4.5,4.5 0 0 1 70,75.5V62.5A4.5,4.5 0 0 1 74.5,58z"/>
+    <path android:fillColor="#FF000000" android:pathData="M51.27 68.91H53.61Q54.9 68.91 55.88 68.55Q56.86 68.18 57.43 67.48Q57.99 66.78 57.99 65.79Q57.99 64.68 57.43 63.95Q56.86 63.22 55.88 62.86Q54.9 62.5 53.61 62.5H49.27V75.5H53.87Q55.33 75.5 56.42 75.11Q57.51 74.72 58.12 73.9Q58.73 73.09 58.73 71.8Q58.73 70.84 58.33 70.16Q57.93 69.47 57.24 69.03Q56.55 68.59 55.69 68.39Q54.82 68.18 53.87 68.18H51.27V69.63H53.63Q54.15 69.63 54.57 69.74Q55 69.84 55.32 70.07Q55.64 70.29 55.82 70.64Q56 70.99 56 71.46Q56 72.14 55.69 72.57Q55.38 72.99 54.84 73.19Q54.31 73.39 53.63 73.39H51.92V64.61H53.37Q54.23 64.61 54.74 65Q55.25 65.39 55.25 66.14Q55.25 66.63 55.02 66.98Q54.79 67.33 54.36 67.51Q53.94 67.69 53.37 67.69H51.27Z"/>
+</vector>

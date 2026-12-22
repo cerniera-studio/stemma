@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Audible: an open book under headphones, the initial on its page (A) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M54,52C47,48 38,48 31,50V76C38,74 47,74 54,78C61,74 70,74 77,76V50C70,48 61,48 54,52Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M54,52V78"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,44A20,20 0 0 1 74,44"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M32.5,40H34.5A2.5,2.5 0 0 1 37,42.5V47.5A2.5,2.5 0 0 1 34.5,50H32.5A2.5,2.5 0 0 1 30,47.5V42.5A2.5,2.5 0 0 1 32.5,40z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M73.5,40H75.5A2.5,2.5 0 0 1 78,42.5V47.5A2.5,2.5 0 0 1 75.5,50H73.5A2.5,2.5 0 0 1 71,47.5V42.5A2.5,2.5 0 0 1 73.5,40z"/>
+    <path android:pathData="M62.89 65.73H68.17L67.93 64.11H63.13ZM65.5 61.24 67.01 64.72 66.98 65.23 68.27 68H70.57L65.5 57.41L60.43 68H62.73L64.05 65.14L64.01 64.69Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="60.4" android:startY="57.4" android:endX="70.6" android:endY="68.0">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

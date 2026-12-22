@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/stemma.py: change it there. -->
+<!-- Poweramp: an amplifier head, gain and volume knobs set, the initial on its front (P) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M32,38H76A6,6 0 0 1 82,44V64A6,6 0 0 1 76,70H32A6,6 0 0 1 26,64V44A6,6 0 0 1 32,38z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M26,46H82"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M56.5,59a5.5,5.5 0 1 0 11,0a5.5,5.5 0 1 0 -11,0z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M62,59L59,55"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M68.5,59a5.5,5.5 0 1 0 11,0a5.5,5.5 0 1 0 -11,0z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M74,59L77.5,55.5"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF6F1E6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,42a1,1 0 1 0 2,0a1,1 0 1 0 -2,0z"/>
+    <path android:pathData="M36.82 53V65H39.27V53ZM38.32 55.07H40.7Q41.67 55.07 42.24 55.51Q42.81 55.96 42.81 56.82Q42.81 57.68 42.24 58.12Q41.67 58.57 40.7 58.57H38.32V60.64H40.7Q42.12 60.64 43.12 60.18Q44.12 59.72 44.65 58.85Q45.18 57.99 45.18 56.82Q45.18 55.63 44.65 54.78Q44.12 53.93 43.12 53.46Q42.12 53 40.7 53H38.32Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="36.8" android:startY="53.0" android:endX="45.2" android:endY="65.0">
+                <item android:offset="0" android:color="#FFF7E6C2"/>
+                <item android:offset="1" android:color="#FFB8995F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
